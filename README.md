@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpeg" width="100%">
+  <img src="banner.jpeg" width = "1600" height = "300px">
 </p>
 # 👋 Hi, I'm Abubakar Ansari
 
