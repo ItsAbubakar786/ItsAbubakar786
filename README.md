@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpeg" width = "100%" alt="Abubakar Ansari Banner" <!-- height = "300px" --> >
+  <img src="banner.jpeg" width = "100%" alt="Abubakar Ansari Banner" >
 </p>
 <h2 align="center">👋 Welcome to my GitHub</h2>
 <p align="left">
