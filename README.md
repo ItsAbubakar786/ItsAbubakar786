@@ -1,7 +1,11 @@
 <p align="center">
   <img src="banner.jpeg" width = "1600" height = "300px">
 </p>
-# 👋 Hi, I'm Abubakar Ansari
+<h2 align="center">👋 Welcome to my GitHub</h2>
+<p align="left">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&pause=1000&color=3B82F6&lines=Frontend+Web+Developer;B.Sc+IT+Student;Learning+React+and+Backend;Open+Source+Learner" />
+</p>
+</p>
 
 ### 💻 B.Sc. Information Technology Student | Frontend Web Developer | Open Source Learner
 
