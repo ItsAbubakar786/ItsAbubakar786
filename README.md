@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="githubBanner.jpeg" width="100%">
+  <img src="banner.jpeg" width="100%">
 </p>
 # 👋 Hi, I'm Abubakar Ansari
 
